@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,100:06B6D4&text=Innvating%20Beyond%20Imagination&fontAlignY=38&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
 </center>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="harshadteli.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="harshadteli's GitHub profile" src="harshadteli.svg" />
 </picture>
