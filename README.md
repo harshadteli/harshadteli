@@ -22,7 +22,7 @@
 ### 💻 AI Developer • Full Stack Developer • Open Source Enthusiast
 
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Modern+Applications;Learning+AI+Every+Day;Always+Creating+Something+New;The+Part+of+Google+Developer+Program+2026"/>
+<!-- <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Modern+Applications;Learning+AI+Every+Day;Always+Creating+Something+New;The+Part+of+Google+Developer+Program+2026"/> -->
 </center>
 
 - 🔭 I’m currently working on **AI ML Projects and Become the Part of Google Developer Program-2026**
