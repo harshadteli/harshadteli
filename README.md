@@ -8,17 +8,24 @@
 </picture></a>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=harshadteli&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-about?username=harshadteli&mode=dark&v=2026-11-11" width="100%" alt="About Harshad Teli: Hii I am the Software Developer · Pursuing Computer Science Engineering at The New College Kolhapur | Java Developer" />
 </picture>
+
+# GitHub Contribution Map
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshadteli"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=harshadteli&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177444561%3Fu%3D2d850932f938c5737d62bab5edc7487adf321551%26v%3D4&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=harshadteli&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177444561%3Fu%3D2d850932f938c5737d62bab5edc7487adf321551%26v%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Harshad Teli's GitHub contribution map" />
+</picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="harshadteli.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="harshadteli's GitHub profile" src="harshadteli.svg" />
 </picture>
+
 
 <hr>
 
