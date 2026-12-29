@@ -2,6 +2,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,100:06B6D4&text=Innvating%20Beyond%20Imagination&fontAlignY=38&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
 </center>
 
+<picture>
+  <img src="pixel-room.svg" width="100%" alt="Harshad Teli's GitHub city visualization in Aurora theme" />
+</picture>
+
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshadteli"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=harshadteli&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-map?username=harshadteli&mode=dark&v=2026-11-11" width="100%" alt="Harshad Teli's repositories as a metro map, one line per language" />
