@@ -96,8 +96,12 @@
 ![](https://streak-stats.demolab.com/?user=harshadteli&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=harshadteli&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-
 ---
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshadteli"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/skin-activity?username=harshadteli&amp;skin=blueprint-cad&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/skin-activity?username=harshadteli&amp;skin=blueprint-cad&amp;mode=dark" width="100%" alt="Harshad Teli's GitHub activity in Blueprint CAD style" />
+</picture></a>
+
 
 [![](https://visitcount.itsvg.in/api?id=harshadteli&icon=0&color=0)](https://visitcount.itsvg.in)
 
